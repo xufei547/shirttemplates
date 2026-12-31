@@ -38,3 +38,14 @@ Unofficial fan-made tool. Not affiliated with, endorsed by, or sponsored by Robl
 - [Testar roupa do Roblox grátis – Veja sua camisa e calça](https://shirttemplates.com/pt/testar-roupa-roblox/): Veja sua camisa ou calça num boneco 3D antes de pagar o upload. O testador de roupa é grátis e confere o tamanho 585×559 no navegador, sem login.
 - [Sobre o Shirt Templates](https://shirttemplates.com/pt/sobre/): O que é este site, por quem ele não fala, como desenhamos os templates de camisa, calça e camiseta e como conferimos o que dizemos sobre o Roblox.
 - [Privacidade – Shirt Templates](https://shirttemplates.com/pt/privacidade/): Sem login, sem cookies nossos, sem estatísticas e sem anúncios. As imagens que você abre no testador de roupas ficam no seu aparelho e nunca vêm para nós.
+
+## Bahasa Indonesia
+
+- [Download template baju Roblox gratis dan coba dalam 3D](https://shirttemplates.com/id/): Download template kosong untuk baju, celana, dan kaos klasik Roblox secara gratis. Coba desainmu di model 3D langsung di browser, tanpa akun.
+- [Template baju Roblox 585×559: PNG transparan gratis](https://shirttemplates.com/id/template-baju-roblox/): Download template baju Roblox transparan gratis dalam format PNG 585×559. Pilih versi kosong atau berlabel dan cek posisi tiap kotak. Tanpa login.
+- [Template celana Roblox 585×559: PNG transparan gratis](https://shirttemplates.com/id/template-celana-roblox/): Download template celana klasik Roblox transparan atau versi berlabel untuk badan dan kedua kaki. PNG 585×559 gratis, tanpa login.
+- [Template kaos Roblox 512×512: PNG transparan gratis](https://shirttemplates.com/id/template-kaos-roblox/): Download template kaos Roblox gratis berupa PNG kosong 512×512 dengan latar transparan. Cek bedanya dengan baju dan cara mencoba kaos tanpa biaya.
+- [Template Roblox transparan 585×559 – Download PNG gratis](https://shirttemplates.com/id/template-roblox-transparan/): Template baju Roblox transparan dengan garis tepi tipis saja. Ada juga versi celana. Cek cara menjaga transparansi saat ekspor. PNG gratis 585×559.
+- [Coba baju Roblox gratis – Tes baju dan celana klasik](https://shirttemplates.com/id/coba-baju-roblox/): Coba baju atau celana Roblox gratis di model balok 3D sebelum membayar untuk upload. Cek ukuran 585×559 langsung di browser, tanpa login.
+- [Tentang Shirt Templates](https://shirttemplates.com/id/tentang/): Kenali situs ini, siapa yang tidak kami wakili, cara kami menggambar template baju, celana, dan kaos, serta cara kami mengecek informasi tentang Roblox.
+- [Privasi – Shirt Templates](https://shirttemplates.com/id/privasi/): Tanpa login, cookie dari kami, analitik, atau iklan. Gambar yang kamu buka saat mencoba baju diproses di perangkatmu dan tidak pernah dikirim ke kami.
