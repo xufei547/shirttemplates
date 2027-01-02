@@ -93,3 +93,14 @@ Unofficial fan-made tool. Not affiliated with, endorsed by, or sponsored by Robl
 - [Roblox Kleidung testen – Shirt und Hose kostenlos ansehen](https://shirttemplates.com/de/roblox-kleidung-testen/): Teste Shirt und Hose gratis an einer 3D-Blockfigur, bevor du für den Upload zahlst. Das Tool prüft die Größe von 585×559 Pixeln im Browser. Ohne Login.
 - [Über diese Seite – Shirt Templates](https://shirttemplates.com/de/ueber/): Wer hinter dieser Seite steckt, wie wir die Vorlagen für Shirt, Hose und T-Shirt zeichnen und wie wir unsere Infos zu Roblox überprüfen.
 - [Datenschutz – Shirt Templates](https://shirttemplates.com/de/datenschutz/): Kein Login, keine Cookies von uns, keine Analyse und keine Werbung. Bilder, die du zur Anprobe öffnest, bleiben auf deinem Gerät. Wir erhalten sie nie.
+
+## Türkçe
+
+- [Roblox kıyafet şablonu – ücretsiz indir ve 3D dene](https://shirttemplates.com/tr/): Roblox klasik kıyafetleri için boş gömlek, pantolon ve tişört şablonlarını ücretsiz indir. Tasarımını tarayıcında 3D dene. Hesap gerekmez.
+- [Roblox kıyafet şablonu: gömlek 585×559, şeffaf PNG](https://shirttemplates.com/tr/roblox-gomlek-sablonu/): Roblox gömlek şablonunu 585×559 şeffaf PNG olarak ücretsiz indir. Boş şablonu seç veya etiketli sürümde her parçanın yerini gör. Giriş gerekmez.
+- [Roblox pantolon şablonu 585×559 – ücretsiz şeffaf PNG](https://shirttemplates.com/tr/roblox-pantolon-sablonu/): Roblox pantolon şablonunu 585×559 PNG olarak ücretsiz indir. Boş şeffaf dosyayı veya gövdeyi ve iki bacağı gösteren etiketli sürümü seç. Giriş gerekmez.
+- [Roblox tişört şablonu 512×512 – ücretsiz şeffaf PNG](https://shirttemplates.com/tr/roblox-tisort-sablonu/): Şeffaf arka planlı boş Roblox tişört şablonunu 512×512 PNG olarak ücretsiz indir. Tişörtle gömleğin farkını ve tişörtünü nasıl ücretsiz deneyeceğini öğren.
+- [Şeffaf Roblox şablonu 585×559 – PNG ücretsiz indir](https://shirttemplates.com/tr/roblox-sablon-seffaf/): İnce dış çizgili şeffaf Roblox gömlek ve pantolon şablonlarını ücretsiz indir. 585×559 PNG dosyanı dışa aktarırken şeffaflığı nasıl koruyacağını öğren.
+- [Roblox kıyafet deneme – gömlek ve pantolonu ücretsiz dene](https://shirttemplates.com/tr/roblox-kiyafet-deneme/): Roblox kıyafet deneme aracıyla gömlek ve pantolonu yüklemeden önce 3D blok modelde ücretsiz dene. 585×559 boyutunu tarayıcında kontrol et. Giriş gerekmez.
+- [Bu site hakkında – Shirt Templates](https://shirttemplates.com/tr/hakkinda/): Bu site ne işe yarıyor, kimin adına konuşmuyoruz? Gömlek, pantolon ve tişört şablonlarını nasıl çizdiğimizi ve Roblox bilgilerini nasıl doğruladığımızı öğren.
+- [Gizlilik – Shirt Templates](https://shirttemplates.com/tr/gizlilik/): Giriş gerekmez. Çerez kullanmıyoruz, analiz veya reklam yok. Kıyafet deneme aracında açtığın resimler kendi cihazında işlenir ve bize hiç gönderilmez.
